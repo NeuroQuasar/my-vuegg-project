@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#6750a4">
+    <title>My App</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="top-app-bar">
+      <h1>My App</h1>
+      <div class="top-app-bar-actions">
+        <button id="help-button" class="icon-button" type="button" aria-label="About this app" title="About">
+          <span aria-hidden="true">?</span>
+        </button>
+        <button id="download-button" class="icon-button" type="button" aria-label="Download project" title="Download">
+          <span aria-hidden="true">↓</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <div class="status-area">
+        <div class="progress-track" role="progressbar" aria-label="Loading" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25">
+          <div class="progress-indicator"></div>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <label class="switch-control">
+          <span>MDC Switch</span>
+          <input id="demo-switch" type="checkbox" checked>
+          <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+        </label>
+      </div>
+
+      <section class="card" aria-labelledby="card-title">
+        <div class="card-media" role="img" aria-label="Abstract gray placeholder image"></div>
+        <div class="card-content">
+          <h2 id="card-title">Title</h2>
+          <p>Subtitle</p>
+        </div>
+        <div class="card-actions">
+          <button type="button" class="text-button" data-action="Action 1">Action 1</button>
+          <button type="button" class="text-button" data-action="Action 2">Action 2</button>
+        </div>
+      </section>
+
+      <label class="form-field">
+        <span class="visually-hidden">Example input</span>
+        <input type="text" placeholder="placeholder">
+      </label>
+
+      <a class="link" href="#card-title">Link</a>
+    </main>
+
+    <button id="fab" class="fab" type="button" aria-label="Add" title="Add">+</button>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
