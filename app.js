@@ -35,8 +35,10 @@ if (typeof document !== "undefined") {
     const link = document.createElement("a");
     link.href = url;
     link.download = "my-vuegg-project.json";
+    document.body.appendChild(link);
     link.click();
-    URL.revokeObjectURL(url);
+    link.remove();
+    window.setTimeout(() => URL.revokeObjectURL(url), 0);
   });
 
   document.querySelector("#fab").addEventListener("click", () => showToast("Add clicked"));

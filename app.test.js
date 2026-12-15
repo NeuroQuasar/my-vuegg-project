@@ -15,3 +15,10 @@ test("createDownload produces valid project JSON", () => {
     "mdc-fab",
   ]);
 });
+
+test("createDownload returns a safe default name", () => {
+  const project = JSON.parse(createDownload());
+
+  assert.equal(project.name, "my-vuegg-project");
+  assert.equal(project.title, "My App");
+});
